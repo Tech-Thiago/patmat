@@ -2,7 +2,7 @@
 
 <img src="docs/banner.png" alt="PatMat — Prospecção de patentes e busca de anterioridade" width="100%">
 
-[![Versão](docs/badges/badge-versao.svg)](https://github.com/Tech-Thiago/patmat/releases/latest)
+[![Versão](docs/badges/badge-versao.svg?v=2)](https://github.com/Tech-Thiago/patmat/releases/latest)
 [![Downloads](docs/badges/badge-downloads.svg)](https://github.com/Tech-Thiago/patmat/releases)
 [![Plataforma](docs/badges/badge-plataforma.svg)](#-instalação-windows)
 [![Licença](docs/badges/badge-licenca.svg)](#-licença)
