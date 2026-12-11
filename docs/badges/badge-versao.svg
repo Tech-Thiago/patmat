@@ -13,10 +13,10 @@
     }
   </style>
   <g clip-path="url(#clip_badge-versao)">
-    <rect width="87" height="32" fill="#0a1420"/>
-    <rect x="87" width="87" height="32" fill="#0e7490"/>
+    <rect width="87" height="32" fill="#0a0f1e"/>
+    <rect x="87" width="87" height="32" fill="#7c3aed"/>
   </g>
-  <rect x="0.75" y="0.75" width="173" height="30.5" rx="8" ry="8" fill="none" stroke="#1e3a4f" stroke-width="1"/>
+  <rect x="0.75" y="0.75" width="173" height="30.5" rx="8" ry="8" fill="none" stroke="#2a2f45" stroke-width="1"/>
   <text class="lbl_badge-versao" x="44" y="20.5" fill="#cbd5e1" text-anchor="middle">VERSÃO</text>
   <text class="lbl_badge-versao" x="131" y="20.5" fill="#ffffff" text-anchor="middle">V0.1.0</text>
 </svg>
